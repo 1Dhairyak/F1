@@ -4,6 +4,8 @@ A full-stack Formula 1 stats and analytics app — live standings, race results,
 
 ## Tech Stack
 
+
+
 **Backend:** FastAPI (Python) + Uvicorn, httpx for async HTTP, Pydantic for validation and settings management.
 
 **Frontend:** React 19 + Vite, React Router v7, Axios.
